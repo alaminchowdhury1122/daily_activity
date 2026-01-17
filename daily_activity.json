@@ -1,0 +1,53 @@
+{
+  "days": {
+    "18": {
+      "Coding": false,
+      "Exercise": true,
+      "Reading": true,
+      "smoking": 20,
+      "spend": 6000
+    },
+    "17": {
+      "Coding": true,
+      "Exercise": true,
+      "Reading": true,
+      "smoking": 12,
+      "spend": 500
+    },
+    "19": {
+      "Coding": true,
+      "Exercise": true,
+      "Reading": true,
+      "smoking": 20,
+      "spend": 1000
+    },
+    "2026-01-18": {
+      "Coding": true,
+      "Exercise": true,
+      "Reading": true,
+      "smoking": 10,
+      "spend": 100
+    },
+    "2026-01-16": {
+      "Coding": true,
+      "Exercise": true,
+      "Reading": true,
+      "smoking": 10,
+      "spend": 100
+    },
+    "2026-01-19": {
+      "Coding": true,
+      "Exercise": true,
+      "Reading": true,
+      "smoking": 8,
+      "spend": 2000
+    },
+    "2026-01-15": {
+      "Coding": true,
+      "Exercise": true,
+      "Reading": true,
+      "smoking": 10,
+      "spend": 20
+    }
+  }
+}

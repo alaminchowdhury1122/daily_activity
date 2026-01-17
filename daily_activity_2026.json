@@ -1,0 +1,13 @@
+{
+  "year": 2026,
+  "month": 1,
+  "days": {
+    "18": {
+      "Coding": false,
+      "Exercise": false,
+      "Reading": false,
+      "smoking": 0,
+      "spend": 700
+    }
+  }
+}
